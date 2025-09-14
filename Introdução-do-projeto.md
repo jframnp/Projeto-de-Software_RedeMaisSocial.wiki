@@ -34,11 +34,3 @@ Para garantir a segurança e a eficácia do processo, o sistema se baseia em reg
 * [cite_start]**Validação de Cadastro:** As contas só são criadas após a validação do e-mail do solicitante, cujo link de verificação é válido por 24 horas[cite: 51].
 * [cite_start]**Verificação de Elegibilidade:** O sistema impõe regras de conformidade, exigindo que voluntários pessoas físicas não possuam antecedentes criminais[cite: 51]. [cite_start]Pessoas jurídicas e ONGs, por sua vez, devem entregar certidões negativas de probidade administrativa e ineligibilidade[cite: 51].
 
----
-
-## 5. Premissas e Restrições Técnicas
-
-O desenvolvimento do projeto está sujeito às seguintes restrições técnicas e de design:
-
-* [cite_start]**Modelagem:** O sistema deve ser modelado utilizando a linguagem de modelagem UML (Unified Modeling Language), seguindo os princípios do paradigma orientado a objetos[cite: 96].
-* [cite_start]**Implementação:** A linguagem de programação definida para o desenvolvimento do sistema é o **Java, versão 8**[cite: 98].
