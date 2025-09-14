@@ -9,7 +9,8 @@ Esta seção documenta as telas e os fluxos de interface para o cenário de um v
 **Tela 1.1: Início do Cadastro**
 * **Objetivo:** Capturar o primeiro contato do candidato.
 * **Elementos:** Campo para E-mail, Campo para CPF/CNPJ, Botão "Iniciar Cadastro".
-* [![alt](url)]
+
+* ![alt](https://github.com/user-attachments/assets/27cb6eab-8946-4210-8d2b-42faa0008094)
 
 **Tela 1.2: Formulário de Dados Pessoais**
 * [cite_start]**Objetivo:** Coletar as informações de identificação do candidato[cite: 64].
