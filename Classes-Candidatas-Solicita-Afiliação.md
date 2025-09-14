@@ -1,16 +1,3 @@
-# Análise de Classes Candidatas a Partir do Protótipo Figma
-
-## Como a Análise Foi Feita (A Metodologia)
-
-A identificação das classes candidatas foi realizada a partir de uma análise visual das telas do protótipo no Figma, seguindo técnicas de Análise e Design Orientado a Objetos:
-
-1.  **Identificação de Substantivos:** Foram identificados os principais conceitos e entidades ("substantivos") presentes nas telas, como `Voluntário`, `Endereço`, `Solicitação`, etc. Estes são os candidatos primários a se tornarem classes.
-2.  **Agrupamento de Atributos:** Campos de formulário e informações relacionadas foram agrupados logicamente. Por exemplo, todos os campos da tela "Endereço" (`CEP`, `Rua`, `Cidade`) se tornaram atributos da classe `Endereco`.
-3.  **Identificação de Ações:** Os botões e ações do usuário nas telas (ex: "Salvar", "Aprovar") foram mapeados para possíveis métodos que as classes poderiam ter (ex: `salvar()`, `aprovar()`).
-4.  **Modelagem do Mundo Real:** A estrutura busca refletir as entidades do mundo real e suas relações, garantindo um modelo de software coeso e organizado.
-
----
-
 ## Cenário 1: Solicitação de Afiliação (Fluxo do Voluntário)
 
 Classes identificadas a partir das telas de cadastro do voluntário.
