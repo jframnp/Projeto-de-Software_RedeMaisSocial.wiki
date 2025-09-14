@@ -33,23 +33,4 @@ Classes identificadas a partir das telas de cadastro do voluntário.
 * **Como Identifiquei:** Todo o fluxo de cadastro representa uma "solicitação" que precisa ser analisada. A tela de "Sucesso" e, principalmente, o painel do administrador ("Solicitações Pendentes") confirmam a necessidade de uma classe para gerenciar o estado deste processo.
 * **Principais Atributos:** `id`, `dataSolicitacao`, `status` (ex: "Pendente", "Aprovado", "Rejeitado"), `voluntarioAssociado`.
 
----
 
-## Cenário 2: Aprovação de Afiliação (Fluxo do Administrador)
-
-Classes identificadas a partir das telas do painel administrativo.
-
-### Classe: `RepresentanteRS`
-* **Como Identifiquei:** Representa o usuário administrador que utiliza a tela de "Login" e acessa o painel de "Solicitações Pendentes". Ele é o ator que executa as ações de aprovação e rejeição.
-* **Principais Atributos:** `id`, `nome`, `credencial` (reutilizando a classe `Credencial`).
-* **Possíveis Métodos:** `aprovarSolicitacao(solicitacao)`, `rejeitarSolicitacao(solicitacao)`.
-
-### Classe: `SolicitacaoAfiliação` (Reutilizada e Detalhada)
-* **Como Identifiquei:** A tela do painel do administrador exibe uma lista de objetos desta classe. A tela de "Detalhes da Solicitação" mostra os dados de um único objeto `SolicitacaoAfiliação` para análise.
-* **Principais Atributos:** (os mesmos do cenário anterior).
-* **Possíveis Métodos:** `aprovar(representante)`, `rejeitar(representante, motivo)`. Os botões "Aprovar" e "Rejeitar" na interface seriam a forma de invocar estes métodos.
-
-### Classe: `ONG`
-* **Como Identifiquei:** Embora o protótipo não mostre o cadastro de ONGs, o objetivo final do projeto (descrito no PDF) é conectar voluntários a elas. A tela de aprovação é o ponto onde o `RepresentanteRS` poderia realizar essa conexão. A ONG é um conceito fundamental para o negócio.
-* **Principais Atributos:** `nome`, `cnpj`, `areaDeAtuacao`, `endereco`, `necessidadesDeVoluntarios`.
-* **Possíveis Métodos:** `adicionarVoluntario(voluntario)`.
