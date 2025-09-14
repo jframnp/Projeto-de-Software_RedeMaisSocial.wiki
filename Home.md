@@ -1,12 +1,20 @@
-# Projeto de Software - REDE MAIS SOCIAL
+# Bem-vindo à Wiki do Projeto Rede Mais Social
 
-Bem-vindo à Wiki do nosso projeto desenvolvido na disciplina de Projeto de Software!
+## Objetivo do Projeto
+[cite_start]Este documento identifica e descreve os requisitos do projeto da Rede Mais Social[cite: 11]. [cite_start]O objetivo é apresentar o comportamento externo do sistema, descrevendo também requisitos não funcionais, restrições de projeto e outros fatores que dão uma visão geral sobre o projeto[cite: 12].
 
-## Navegação
-- [Tema e Público-Alvo](Tema-e-Publico-Alvo)
-- [Storyboard](Storyboard)
-- [Planejamento de Implementação](Planejamento-de-Implementacao)
-- [Conceitos de Orientação a Objetos](Conceitos-OO)
-- [Diagramas UML](Diagramas-UML)
-- [Execução e Resultados](Execucao-e-Resultados)
-- [Conclusão](Conclusao)
+---
+
+## Navegação Rápida
+
+* **Visão Geral**
+    * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
+    * [Design System (Cores e Fontes)](Design-System-Cores-e-Fontes)
+
+* **Cenário de Uso 01: Solicita Afiliação (Voluntário)**
+    * [Protótipo de Telas - Solicita Afiliação](Protótipo-de-Telas-Solicita-Afiliação)
+    * [Classes Candidatas - Solicita Afiliação](Classes-Candidatas-Solicita-Afiliação)
+
+* **Cenário de Uso 02: Aprova Afiliação (Admin)**
+    * [Protótipo de Telas - Aprova Afiliação](Protótipo-de-Telas-Aprova-Afiliação)
+    * [Classes Candidatas - Aprova Afiliação](Classes-Candidatas-Aprova-Afiliação)
