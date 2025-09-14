@@ -1,6 +1,4 @@
-* [Home](Home)
-
----
+# 📖 Navegação
 
 ##### **Visão Geral**
 * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
@@ -17,3 +15,9 @@
 ##### **UC003: Aprova Afiliação**
 * [Protótipo de Telas](Protótipo-de-Telas-Aprova-Afiliação)
 * [Classes Candidatas](Classes-Candidatas-Aprova-Afiliação)
+
+
+---
+
+📌 *Disciplina: Projeto de Software*  
+👥 *Equipe: [coloque os nomes aqui]*
