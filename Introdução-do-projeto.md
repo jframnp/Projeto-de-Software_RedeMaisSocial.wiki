@@ -6,6 +6,8 @@
 
 A plataforma visa criar um ecossistema onde voluntários possam se conectar com Organizações Não Governamentais (ONGs) de forma estruturada e segura.
 
+<img width="500" height="500" alt="Gemini_Generated_Image_m98nw4m98nw4m98n-removebg-preview" src="https://github.com/user-attachments/assets/f5e0052e-5e5a-444f-99e2-177ae9085a9f" />
+
 ---
 
 ## 2. O Modelo de Negócio
