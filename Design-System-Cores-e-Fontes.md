@@ -44,12 +44,3 @@ A tipografia foi escolhida com foco total na **legibilidade e modernidade** em d
 * **Uso:** Parágrafos, descrições, rótulos de formulários e qualquer texto longo.
 * **Peso Recomendado:**
     * `Regular (400)` para garantir a melhor legibilidade.
-
----
-
-## 3. Guia de Aplicação Rápida
-
-* **Títulos de Página:** Montserrat Bold, 24px-32px, cor `#212529`.
-* **Rótulos de Formulário:** Lato Regular, 14px, cor `#6C757D`.
-* **Texto de Botões:** Montserrat SemiBold, 16px, cor `#FFFFFF` (branco).
-* **Links no Corpo do Texto:** Usar a cor primária `#2A7DE1` para se destacarem.
