@@ -3,16 +3,13 @@
 Classes identificadas a partir das telas de cadastro do voluntário.
 
 ### Classe: `Voluntario`
-* **Como Identifiquei:** Representa a entidade principal que está se afiliando. As telas de cadastro de dados pessoais são a fonte primária de informações para esta classe.
 * **Principais Atributos:** `nomeCompleto`, `email`, `celular`. Esta classe também teria associações com outras classes, como `Endereco`, `Perfil` e `Credencial`.
 * **Possíveis Métodos:** `salvar()`, `validarDados()`, `atualizarPerfil()`.
 
 ### Classe: `PessoaFisica` (herda de `Voluntario`)
-* **Como Identifiquei:** A tela "Como você deseja se cadastrar?" cria uma clara divisão. O formulário específico para Pessoa Física solicita dados únicos.
 * **Principais Atributos:** `cpf`, `dataNascimento`.
 
 ### Classe: `PessoaJuridica` (herda de `Voluntario`)
-* **Como Identifiquei:** É a outra opção de cadastro, representando uma empresa ou organização voluntária, com seus próprios dados e regras de negócio.
 * **Principais Atributos:** `cnpj`, `razaoSocial`, `nomeFantasia`.
 
 ### Classe: `Endereco`
