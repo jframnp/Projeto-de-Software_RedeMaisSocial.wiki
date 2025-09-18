@@ -4,6 +4,7 @@ Esta seção documenta as telas e os fluxos de interface para o cenário de um a
 
 ---
 
+
 ### Fluxo Principal (Aprovação de um Candidato)
 
 Esta é a sequência de telas para o "caminho feliz", onde o administrador aprova um candidato com sucesso.
@@ -11,9 +12,7 @@ Esta é a sequência de telas para o "caminho feliz", onde o administrador aprov
 **Tela 2.1: Login do Administrador**
 * **Objetivo:** Autenticar o Representante da Rede Mais Social para que ele possa acessar o painel de gerenciamento.
 * **Elementos:** Logo, Título "Faça login como administrador", Subtítulo de apoio, Campo para E-mail, Campo para Senha, Botão "Login".
-* ![Tela de Login do Administrador](https://github.com/user-attachments/assets/1e52375d-5664-4622-8ce6-534719e8d9bd)
-
-<img width="647" height="386" alt="anarossi" src="https://github.com/user-attachments/assets/1e52375d-5664-4622-8ce6-534719e8d9bd" />
+* ![Tela de Login do Administrador](https://github.com/user-attachments/assets/a5fe39ad-374d-4ffd-bde8-27093c1bd649)
 
 
 **Tela 2.2: Painel de Candidatos**
