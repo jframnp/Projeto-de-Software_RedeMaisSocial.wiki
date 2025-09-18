@@ -11,7 +11,10 @@ Esta é a sequência de telas para o "caminho feliz", onde o administrador aprov
 **Tela 2.1: Login do Administrador**
 * **Objetivo:** Autenticar o Representante da Rede Mais Social para que ele possa acessar o painel de gerenciamento.
 * **Elementos:** Logo, Título "Faça login como administrador", Subtítulo de apoio, Campo para E-mail, Campo para Senha, Botão "Login".
-* ![Tela de Login do Administrador](<img width="188" height="387" alt="image" src="https://github.com/user-attachments/assets/23a8f4f0-418d-4a19-a864-7985735a7efc" />)
+* ![Tela de Login do Administrador](https://github.com/user-attachments/assets/1e52375d-5664-4622-8ce6-534719e8d9bd)
+
+<img width="647" height="386" alt="anarossi" src="https://github.com/user-attachments/assets/1e52375d-5664-4622-8ce6-534719e8d9bd" />
+
 
 **Tela 2.2: Painel de Candidatos**
 * **Objetivo:** Apresentar ao administrador uma lista de todos os candidatos (ONGs e Voluntários) que aguardam análise, permitindo ações rápidas.
