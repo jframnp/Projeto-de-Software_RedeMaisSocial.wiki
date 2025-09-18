@@ -15,7 +15,7 @@ Esta seção documenta as telas e os fluxos de interface para o cenário de um v
 **Tela 1.2: Formulário de Dados Pessoais**
 * [cite_start]**Objetivo:** Coletar as informações de identificação do candidato[cite: 64].
 * [cite_start]**Elementos:** Campos para nome, sexo, data de nascimento, endereço, profissão, etc.[cite: 64]. Botões "Próximo" e "Voltar".
-* [INSERIR IMAGEM DA TELA 1.2 AQUI]
+* * ![alt](https://github.com/jframnp/Projeto-de-Software_RedeMaisSocial/assets/Cenário 1-Solicitação de Afiliação-UC002 Fluxo do Voluntário/Fluxo principal/TELA 1.6-SOLICITAÇÃO ENVIADA COM SUCESSO.png)
 
 **(Continue para as outras telas do fluxo principal: 1.3, 1.4, 1.5, 1.6)**
 
