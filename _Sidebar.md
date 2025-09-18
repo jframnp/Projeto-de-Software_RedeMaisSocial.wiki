@@ -20,4 +20,4 @@
 ---
 
 📌 *Disciplina: Projeto de Software*  
-👥 *Equipe: [coloque os nomes aqui]*
+👥 *Equipe: **João Francisco - 10443666 ; Enzo Maranho - 10436106***
