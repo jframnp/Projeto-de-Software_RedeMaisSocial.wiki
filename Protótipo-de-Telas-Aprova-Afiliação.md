@@ -18,17 +18,17 @@ Esta é a sequência de telas para o "caminho feliz", onde o administrador aprov
 **Tela 2.2: Painel de Candidatos**
 * **Objetivo:** Apresentar ao administrador uma lista de todos os candidatos (ONGs e Voluntários) que aguardam análise, permitindo ações rápidas.
 * **Elementos:** Título "Bem vindo", Botões de filtro ("Ongs", "Voluntários"), Lista de candidatos pendentes, Ícone de aprovação (check verde) para cada candidato, Ícone de rejeição (X vermelho) para cada candidato, Seta para expandir detalhes.
-* ![Painel de Candidatos](/assets/Cenário%202-Aprovação%20de%20Afiliação-UC003/Fluxo%20Principal/TELA%202.2-PAINEL-DE-CANDIDATOS.png)
+* ![Painel de Candidatos](https://github.com/user-attachments/assets/56171c5e-848c-48fb-81c1-7e10acd78395)
 
 **Tela 2.3: Detalhes do Candidato (Vista Expandida)**
 * **Objetivo:** Exibir todas as informações de um candidato para que o administrador possa tomar uma decisão informada antes de aprovar ou reprovar.
 * **Elementos:** (Exemplo para Voluntário) Telefone, Sexo, Data de Nascimento, Nacionalidade, Endereço, Profissão, Perfil, Interesses, Habilidades. (Exemplo para Ong) Telefone, Nome do Responsável, Área de Atuação, links para Certidões em PDF.
-* ![Detalhes do Candidato](/assets/Cenário%202-Aprovação%20de%20Afiliação-UC003/Fluxo%20Principal/TELA%202.3-DETALHES-DO-CANDIDATO.png)
+* ![Detalhes do Candidato](https://github.com/user-attachments/assets/f038a349-7003-43fc-9e18-46be7f927ca4)
 
 **Tela 2.4: Candidato Aprovado**
 * **Objetivo:** Confirmar ao administrador que a aprovação do candidato foi processada com sucesso.
 * **Elementos:** Ícone de check verde, Título "Candidato aprovado!", Mensagem de confirmação ("Candidato foi aprovado e o e-mail já foi enviado."), Link "VOLTAR PARA A PÁGINA INICIAL".
-* ![Candidato Aprovado](/assets/Cenário%202-Aprovação%20de%20Afiliação-UC003/Fluxo%20Principal/TELA%202.4-CANDIDATO-APROVADO.png)
+* ![Candidato Aprovado](https://github.com/user-attachments/assets/6a800a9b-d26e-46e2-a99a-29e3418176d5)
 
 ---
 
@@ -43,9 +43,4 @@ Esta seção descreve os caminhos que não seguem a aprovação direta, como a r
 **Tela A2.2: Candidato Rejeitado (Confirmação)**
 * **Objetivo:** Confirmar ao administrador que a rejeição do candidato foi processada com sucesso.
 * **Elementos:** Ícone de X vermelho, Título "Candidato rejeitado.", Mensagem de confirmação ("Infelizmente o candidato não tinha os requisitos necessários."), Link "VOLTAR PARA A PÁGINA INICIAL".
-* ![Candidato Rejeitado](/assets/Cenário%202-Aprovação%20de%20Afiliação-UC003/Fluxo%20Alternativo/TELA%20A2.2-CANDIDATO-REJEITADO.png)
-
-**Tela A2.3: Painel Vazio**
-* **Objetivo:** Informar ao administrador de forma clara que não há tarefas pendentes.
-* **Elementos:** Título "Bem vindo", Botões de filtro ("Ongs", "Voluntários"), Mensagem central na área da lista: "Não há candidatos pendentes para análise.".
-* ![Painel Vazio](/assets/Cenário%202-Aprovação%20de%20Afiliação-UC003/Fluxo%20Alternativo/TELA%20A2.3-PAINEL-VAZIO.png)
+* ![Candidato Rejeitado](https://github.com/user-attachments/assets/72cbe7d8-4303-45a6-8639-4d539d397347)
