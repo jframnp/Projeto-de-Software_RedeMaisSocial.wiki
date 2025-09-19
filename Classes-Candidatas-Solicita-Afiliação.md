@@ -2,14 +2,14 @@
 
 Classes identificadas a partir das telas de cadastro do voluntário.
 
-### Classe: `Voluntario`
+### Classe: `Candidato`
 * **Principais Atributos:** `nomeCompleto`, `email`, `celular`. Esta classe também teria associações com outras classes, como `Endereco`, `Perfil` e `Credencial`.
 * **Possíveis Métodos:** `salvar()`, `validarDados()`, `atualizarPerfil()`.
 
-### Classe: `PessoaFisica` (herda de `Voluntario`)
+### Classe: `PessoaFisica` (herda de `Candidato`)
 * **Principais Atributos:** `cpf`, `dataNascimento`.
 
-### Classe: `PessoaJuridica` (herda de `Voluntario`)
+### Classe: `PessoaJuridica` (herda de `Candidato`)
 * **Principais Atributos:** `cnpj`, `razaoSocial`, `nomeFantasia`.
 
 ### Classe: `Endereco`
@@ -24,6 +24,6 @@ Classes identificadas a partir das telas de cadastro do voluntário.
 * **Possíveis Métodos:** `autenticar(senha)`, `alterarSenha(novaSenha)`.
 
 ### Classe: `SolicitacaoAfiliação`
-* **Principais Atributos:** `id`, `dataSolicitacao`, `status` (ex: "Pendente", "Aprovado", "Rejeitado"), `voluntarioAssociado`.
+* **Principais Atributos:** `id`, `dataSolicitacao`, `status` (ex: "Pendente", "Aprovado", "Rejeitado"), `candidatoAssociado`.
 
 
