@@ -21,7 +21,7 @@
 ---
 
 ##### **Modelagem UML**
-* [Diagrama Consolidado](Diagrama-de-Classes-Consolidado)
+* [Diagrama de Classes](Diagrama-de-Classes-Consolidado)
 
 
 ---
