@@ -12,9 +12,12 @@
     * [Design System (Cores e Fontes)](Design-System-Cores-e-Fontes)
 
 * **Cenário de Uso 01: Solicita Afiliação (Voluntário)**
-    * [Protótipo de Telas - Solicita Afiliação](Protótipo-de-Telas-Solicita-Afiliação)
+    * [Protótipo de Telas](Protótipo-de-Telas-Solicita-Afiliação)
     * [Classes Candidatas - Solicita Afiliação](Classes-Candidatas-Solicita-Afiliação)
 
 * **Cenário de Uso 02: Aprova Afiliação (Admin)**
-    * [Protótipo de Telas - Aprova Afiliação](Protótipo-de-Telas-Aprova-Afiliação)
+    * [Protótipo de Telas](Protótipo-de-Telas-Aprova-Afiliação)
     * [Classes Candidatas - Aprova Afiliação](Classes-Candidatas-Aprova-Afiliação)
+
+* **Modelagem UML Consolidada**
+    * [Diagrama de Classes Consolidado](Diagrama-de-Classes-Consolidado)
