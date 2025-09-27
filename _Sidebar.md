@@ -1,4 +1,6 @@
-# 📖 Navegação
+* [Home](Home)
+
+---
 
 ##### **Visão Geral**
 * [Introdução do projeto](Introdução-do-projeto)
@@ -15,6 +17,11 @@
 ##### **UC003: Aprova Afiliação**
 * [Protótipo de Telas](Protótipo-de-Telas-Aprova-Afiliação)
 * [Classes Candidatas](Classes-Candidatas-Aprova-Afiliação)
+
+---
+
+##### **Modelagem UML**
+* [Diagrama Consolidado](Diagrama-de-Classes-Consolidado)
 
 
 ---
