@@ -10,7 +10,8 @@ A estrutura foi projetada para ser extensível e organizada, utilizando herança
 
 O diagrama abaixo ilustra todas as classes do sistema e como elas se relacionam.
 
-![Diagrama de Classes Consolidado](URL_PARA_A_IMAGEM_DO_DIAGRAMA_CONSOLIDADO)
+![Diagrama de Classes Consolidado](https://github.com/user-attachments/assets/76265976-4f3c-4f0b-a6c0-eef12b2b59fb)
+
 
 ---
 
