@@ -2,7 +2,6 @@
 
 Este diagrama representa a fusão das classes identificadas nos dois principais cenários de uso da plataforma: **Solicitação de Afiliação (UC002)** e **Aprovação de Afiliação (UC003)**. O objetivo é criar um modelo de domínio coeso que sirva de base para o desenvolvimento do sistema.
 
-A estrutura foi projetada para ser extensível e organizada, utilizando herança para especializar os tipos de voluntários e compondo objetos para representar conceitos como `Endereco` e `Perfil`.
 
 ---
 
