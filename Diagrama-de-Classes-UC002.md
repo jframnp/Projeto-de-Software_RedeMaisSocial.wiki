@@ -6,7 +6,7 @@ Este diagrama de classes foca exclusivamente nas entidades e estruturas de dados
 
 ## Diagrama Visual
 
-![Diagrama de Classes do Cenário 1](URL_DA_SUA_IMAGEM_DO_DIAGRAMA_UC002)
+![Diagrama de Classes do Cenário 1](https://github.com/user-attachments/assets/3e5c2097-0be7-4ee5-b63d-38537e6c6d12)
 
 ---
 
