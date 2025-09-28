@@ -6,7 +6,8 @@ Este diagrama de classes foca nas entidades e interações do fluxo de **aprova�
 
 ## Diagrama Visual
 
-![Diagrama de Classes do Cenário 2](URL_DA_SUA_IMAGEM_DO_DIAGRAMA_UC003)
+![Diagrama de Classes do Cenário 2](https://github.com/user-attachments/assets/8ad08771-cc8e-408c-add2-c1799d7c8ddd)
+
 
 ---
 
