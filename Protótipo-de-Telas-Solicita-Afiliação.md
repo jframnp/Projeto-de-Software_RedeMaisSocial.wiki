@@ -33,7 +33,7 @@ Esta seção documenta as telas e os fluxos de interface para o cenário de um v
 **Tela 1.3: Formulário de Perfil e Habilidades**
 * **Objetivo:** Coletar dados sobre as competências e interesses do voluntário para futuras recomendações.
 * **Elementos:** Título "Seu Perfil", Indicador de progresso, Campo "Habilidades", Campo "Áreas de Interesse", Botão "Voltar", Botão "Próximo".
-* ![Formulário de Perfil e Habilidades](https://github.com/user-attachments/assets/f0cfe7e5-5306-4994-bde2-1c820c8b00ae)
+* ![Formulário de Perfil e Habilidades](https://github.com/user-attachments/assets/e220f971-220f-46aa-a0af-d1bbfd352f42)
 
 **Tela 1.4: Criação de Senha**
 * **Objetivo:** Permitir que o usuário crie suas credenciais de acesso seguro à plataforma.
