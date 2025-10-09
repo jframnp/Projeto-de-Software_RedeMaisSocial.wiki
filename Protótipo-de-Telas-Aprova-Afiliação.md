@@ -23,7 +23,7 @@ Esta é a sequência de telas para o "caminho feliz", onde o administrador aprov
 **Tela 2.3: Detalhes do Candidato (Vista Expandida)**
 * **Objetivo:** Exibir todas as informações de um candidato para que o administrador possa tomar uma decisão informada antes de aprovar ou reprovar.
 * **Elementos:** (Exemplo para Voluntário) Telefone, Sexo, Data de Nascimento, Nacionalidade, Endereço, Profissão, Perfil, Interesses, Habilidades. (Exemplo para Ong) Telefone, Nome do Responsável, Área de Atuação, links para Certidões em PDF.
-* ![Detalhes do Candidato](https://github.com/user-attachments/assets/f038a349-7003-43fc-9e18-46be7f927ca4)
+* ![Detalhes do Candidato](https://github.com/user-attachments/assets/13672d93-db63-46db-8fab-a732584a893b)
 
 **Tela 2.4: Candidato Aprovado**
 * **Objetivo:** Confirmar ao administrador que a aprovação do candidato foi processada com sucesso.
