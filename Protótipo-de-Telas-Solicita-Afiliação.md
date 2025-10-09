@@ -12,7 +12,13 @@ Esta seção documenta as telas e os fluxos de interface para o cenário de um v
 * **CPF:**
 * ![alt](https://github.com/user-attachments/assets/c363f4ec-a68f-45a6-9c0f-145c6638b88a)
 * **CNPJ**
-* ![alt]("https://github.com/user-attachments/assets/6e7e69b1-f8a1-495d-b442-0b1924352abd")
+* ![alt](https://github.com/user-attachments/assets/6e7e69b1-f8a1-495d-b442-0b1924352abd)
+
+**Tela 1.1.1: Verificação de Email**
+* **Objetivo:** Verificar o Email do candidato.
+* **Elementos:** Campo para o código, recebido pelo Email.
+* ![alt](https://github.com/user-attachments/assets/a8e642d8-c073-4ccf-8984-df3806d12a56)
+
 
 **Tela 1.2: Formulário de Dados Pessoais**
 * **Objetivo:** Coletar as informações de identificação pessoal do voluntário.
