@@ -34,7 +34,7 @@ Esta seção documenta as classes candidatas que modelam o **processo completo**
 * **Classe: `Vaga`**
     * **Atributos:** `id`, `descricao`, `quantidade`, `localizacao`.
 
-* **Classes: `Perfil`, `Habilidade`, `Interesse` (Reutilizadas)**
+* **Classes: `Perfil`, `Habilidade`, `Interesse`**
 
 * **Classe: `Recomendacao`**
     * **Atributos:** `id`, `dataRecomendacao`, `status` (Enviada, Aceita, Recusada).
