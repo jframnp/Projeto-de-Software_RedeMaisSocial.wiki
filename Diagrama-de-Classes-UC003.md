@@ -6,13 +6,6 @@ Este diagrama de classes foca nas entidades e interações do fluxo de **aprova�
 
 ## Diagrama Visual
 
-![Diagrama de Classes do Cenário 2](https://github.com/user-attachments/assets/8ad08771-cc8e-408c-add2-c1799d7c8ddd)
+<img width="976" height="737" alt="image" src="https://github.com/user-attachments/assets/9a9e4bbe-5c33-4ec2-bec6-c11a90826622" />
 
 
----
-
-## Detalhamento das Classes
-
-* **`RepresentanteRS`**: Representa o administrador logado no sistema, responsável por analisar e gerenciar as solicitações. É o ator principal deste fluxo.
-* **`SolicitacaoAfiliação`**: É a classe central deste cenário, representando cada cadastro pendente. O administrador interage diretamente com os objetos desta classe para aprovar ou rejeitar um candidato.
-* **`Voluntario` e `ONG`**: Classes que representam os tipos de candidatos. Os dados contidos nestas classes são lidos pelo `RepresentanteRS` durante a análise da `SolicitacaoAfiliação`.
