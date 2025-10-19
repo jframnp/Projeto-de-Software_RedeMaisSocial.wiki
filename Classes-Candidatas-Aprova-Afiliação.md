@@ -1,28 +1,29 @@
-# Classes Candidatas: Aprovação de Afiliação (UC003)
-
-Esta seção documenta as classes de software candidatas identificadas a partir do protótipo do painel administrativo.
+# Classes Candidatas: Aprovação de Afiliação e Recomendação (Caso 2)
 
 ---
 
-### Classe: `RepresentanteRS`
-* **Principais Atributos:** `id`, `nome`, `credencial` (que conteria o email e a senha).
-* **Possíveis Métodos:** `login()`, `logout()`, `visualizarSolicitacoes()`.
 
-### Classe: `SolicitacaoAfiliação`
-* **Principais Atributos:** `id`, `candidato` (um objeto que pode ser do tipo `Voluntario` ou `ONG`), `status` (ex: "Pendente", "Aprovado", "Rejeitado"), `dataSolicitacao`.
-* **Possíveis Métodos:** `aprovar()`, `rejeitar()`.
+* **Classe: `RepresentantePlataforma` (ou `RepresentanteRS`)**
 
-### Classe: `Voluntario` (Reutilizada do Cenário 1)
-* **Como Identifiquei:** A tela de detalhes expandidos para um "Voluntário" exibe todos os atributos que seriam armazenados nesta classe.
-* **Principais Atributos:** `nome`, `telefone`, `sexo`, `dataDeNascimento`, `nacionalidade`, `endereco`, `profissao`, `perfil`, `interesses`, `habilidades`.
+* **Classe: `SolicitacaoAfiliação`**
 
-### Classe: `ONG`
-* **Principais Atributos:** `nome`, `telefone`, `nomeDoResponsavel`, `areaDeAtuacao`, `listaDeCertidoes`.
-* **Possíveis Métodos:** `verificarCertidoes()`.
+* **Classe: `Entidade` (Abstrata - Reutilizada do Cenário 1)**
 
-### Classe: `Certidao`
-* **Principais Atributos:** `nomeDocumento`, `linkParaArquivo`.
+* **Classes: `PessoaFisica` e `PessoaJuridica` (Reutilizadas)**
 
-### Classe: `Credencial` (Reutilizada do Cenário 1)
-* **Principais Atributos:** `email`, `senhaCriptografada`.
-* **Possíveis Métodos:** `autenticar(senha)`.
+* **Classe: `Certidao`**
+
+* **Classe: `Credencial` (Reutilizada do Cenário 1)**
+
+
+* **Classe: `Voluntario`**
+
+* **Classe: `ONG`**
+
+* **Classe: `Campanha`**
+
+* **Classe: `Vaga`**
+
+* **Classes: `Perfil`, `Habilidade`, `Interesse` (Reutilizadas)**
+
+* **Classe: `Recomendacao`**
