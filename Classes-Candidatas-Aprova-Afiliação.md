@@ -11,7 +11,7 @@ Esta seção documenta as classes candidatas que modelam o **processo completo**
     * **Atributos:** `id`, `dataSolicitacao`, `status` (Pendente, Aprovado, Rejeitado), `motivoRejeicao` 
     * **Métodos:** `aprovar()`, `rejeitar()`.
 
-* **Classe: `Entidade` (Abstrata - Reutilizada do Cenário 1)**
+* **Classe: `Entidade`**
     * **Subclasses:** `PessoaFisica`, `PessoaJuridica`.
 
 * **Classes: `PessoaFisica` e `PessoaJuridica` (Reutilizadas)**
