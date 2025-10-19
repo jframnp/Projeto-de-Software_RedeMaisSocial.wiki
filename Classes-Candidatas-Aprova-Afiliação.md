@@ -14,7 +14,7 @@ Esta seção documenta as classes candidatas que modelam o **processo completo**
 * **Classe: `Entidade`**
     * **Subclasses:** `PessoaFisica`, `PessoaJuridica`.
 
-* **Classes: `PessoaFisica` e `PessoaJuridica` (Reutilizadas)**
+* **Classes: `PessoaFisica` e `PessoaJuridica`**
 
 * **Classe: `Certidao`**
     * **Atributos:** `nomeDocumento`, `urlArquivo`.
