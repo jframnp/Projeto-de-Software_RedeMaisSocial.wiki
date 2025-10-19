@@ -12,7 +12,6 @@ Esta seção documenta as classes candidatas que modelam o **processo completo**
     * **Métodos:** `aprovar()`, `rejeitar()`.
 
 * **Classe: `Entidade`**
-    * **Subclasses:** `PessoaFisica`, `PessoaJuridica`.
 
 * **Classes: `PessoaFisica` e `PessoaJuridica`**
 
