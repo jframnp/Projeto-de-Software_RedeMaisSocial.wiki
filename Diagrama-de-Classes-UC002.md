@@ -5,4 +5,5 @@ Este diagrama de classes foca exclusivamente nas entidades e estruturas de dados
 ---
 
 ## Diagrama Visual
-<img width="826" height="874" alt="Captura de tela 2025-10-19 154114" src="https://github.com/user-attachments/assets/7e73962d-4e2f-444b-bca8-82d63f2419ac" />
+<img width="803" height="840" alt="image" src="https://github.com/user-attachments/assets/659f4255-85e9-40e9-865f-61b8d02cf07e" />
+
