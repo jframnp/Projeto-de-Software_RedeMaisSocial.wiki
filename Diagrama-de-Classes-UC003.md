@@ -6,6 +6,7 @@ Este diagrama de classes foca nas entidades e interações do fluxo de **aprova�
 
 ## Diagrama Visual
 
-<img width="976" height="737" alt="image" src="https://github.com/user-attachments/assets/9a9e4bbe-5c33-4ec2-bec6-c11a90826622" />
+<img width="1584" height="956" alt="image" src="https://github.com/user-attachments/assets/6e164f12-5864-4216-8e8a-bdcd7417d243" />
+
 
 
