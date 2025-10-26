@@ -12,6 +12,7 @@
 * [Protótipo de Telas](Protótipo-de-Telas-Solicita-Afiliação)
 * [Classes Candidatas](Classes-Candidatas-Solicita-Afiliação)
 * [Diagrama de Classes (UC002)](Diagrama-de-Classes-UC002)
+* [Diagrama de Sequência (UC002)](Diagrama-de-Sequência-UC002)
 
 
 ---
@@ -20,6 +21,7 @@
 * [Protótipo de Telas](Protótipo-de-Telas-Aprova-Afiliação)
 * [Classes Candidatas](Classes-Candidatas-Aprova-Afiliação)
 * [Diagrama de Classes (UC003)](Diagrama-de-Classes-UC003)
+* [Diagrama de Sequência (UC003)](Diagrama-de-Sequência-UC003)
 
 ---
 
