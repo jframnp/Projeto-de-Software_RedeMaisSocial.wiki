@@ -26,12 +26,12 @@
 ---
 
 ##### **Modelagem UML**
-* [Diagrama de Classes](Diagrama-de-Classes-Consolidado)
+* [Modelagem UML](Diagrama-de-Classes-Consolidado)
 
 ---
 
 ##### **Diagrama de Entidade e Relacionamento + SCRIPT**
-* [Diagrama de Classes](Diagrama-de-Entidade-e-Relacionamento-SCRIPT)
+* [Diagrama de Entidade e Relacionamento + SCRIPT](Diagrama-de-Entidade-e-Relacionamento-SCRIPT)
 
 ---
 
