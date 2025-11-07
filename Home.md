@@ -24,4 +24,4 @@
     * [Diagrama de Classes (UC003)](Diagrama-de-Classes-UC003)
 
 * **Modelagem UML Consolidada**
-    * [Diagrama de Classes Consolidado](Diagrama-de-Classes-Consolidado)
+    * [Modelagem UML Consolidada](Diagrama-de-Classes-Consolidado)
