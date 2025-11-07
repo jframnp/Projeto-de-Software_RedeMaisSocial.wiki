@@ -3,6 +3,7 @@ Esse é o diagrama MER que criamos em base dos diagramas anteriores.
 
 Em seguida, o script para a construcao de banco de dados, correspondente ao MER
 
+```sql
 SET FOREIGN_KEY_CHECKS=0;
 DROP TABLE IF EXISTS Recomendacao;
 DROP TABLE IF EXISTS Vaga_Interesses;
@@ -266,3 +267,4 @@ CREATE TABLE Recomendacao (
     FOREIGN KEY (candidato_id) REFERENCES Candidato(id_candidato),
     FOREIGN KEY (vaga_id) REFERENCES Vaga(id_vaga)
 );
+```
