@@ -34,6 +34,10 @@
 * [Diagrama de Entidade e Relacionamento + SCRIPT](Diagrama-de-Entidade-e-Relacionamento-SCRIPT)
 
 ---
+##### **Modelo relacional + esquema de Banco de dados da sua aplicação**
+* [Modelo relacional + esquema de Banco de dados da sua aplicação](Diagrama-de-Entidade-e-Relacionamento-SCRIPT)
+
+---
 
 📌 *Disciplina: Projeto de Software*  
 👥 *Equipe: **João Francisco - 10443666 ; Enzo Maranho - 10436106***
