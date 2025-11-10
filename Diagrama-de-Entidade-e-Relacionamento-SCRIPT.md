@@ -1,3 +1,11 @@
+# Modelo relacional + esquema de Banco de dados da sua aplicação
+
+Este diagrama representa a fusão das classes identificadas nos dois principais cenários de uso da plataforma: **Solicitação de Afiliação (UC002)** e **Aprovação de Afiliação (UC003)**.
+
+
+---
+
+
 ![Diagrama modelo entidade relacionamento](https://github.com/user-attachments/assets/9fddfd4d-62af-431f-beba-054e3d7fdc2e)
 Esse é o diagrama MER que criamos em base dos diagramas anteriores.
 
