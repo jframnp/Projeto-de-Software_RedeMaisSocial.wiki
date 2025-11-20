@@ -84,3 +84,22 @@ Voluntario voluntario = new Voluntario();
 voluntario.setEntidade(entidade);
 // A instância é persistida aqui (Criação Implícita)
 voluntarioRepository.save(voluntario);
+
+---
+
+## 🎥 Vídeo de Explicação
+
+Vídeo demonstrando a relação entre os diagramas e o código, além da execução do fluxo principal (listagem, detalhes, aprovação e rejeição).
+
+[**👉 Assistir ao Vídeo de Explicação**](LINK_DO_VIDEO_AQUI)
+*(Substitua este link pelo URL do seu vídeo)*
+
+---
+
+## 🚀 Instruções de Execução
+
+### Clonar e Rodar
+Execute o comando abaixo na raiz do projeto:
+
+```bash
+mvn spring-boot:run
