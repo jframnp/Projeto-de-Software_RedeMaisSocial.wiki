@@ -33,6 +33,11 @@
 ##### **Diagrama de Entidade e Relacionamento + SCRIPT**
 * [Diagrama de Entidade e Relacionamento + SCRIPT](Diagrama-de-Entidade-e-Relacionamento-SCRIPT)
 
+---
+
+##### **Implementação do Caso de Uso: Aprova afiliação**
+* [Implementação do Caso de Uso](Implementação-do-Caso-de-Uso-Aprova-afiliação)
+
 
 
 📌 *Disciplina: Projeto de Software*  
