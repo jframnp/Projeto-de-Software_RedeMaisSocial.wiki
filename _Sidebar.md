@@ -39,6 +39,7 @@
 * [Implementação do Caso de Uso](Implementação-do-Caso-de-Uso-Aprova-afiliação)
 
 
+---
 
 📌 *Disciplina: Projeto de Software*  
 👥 *Equipe: **João Francisco - 10443666 ; Enzo Maranho - 10436106***
