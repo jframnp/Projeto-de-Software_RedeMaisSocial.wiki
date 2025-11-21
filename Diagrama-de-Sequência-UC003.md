@@ -5,4 +5,4 @@ Este diagrama de classes foca nas entidades e interações do fluxo de **aprova�
 ---
 
 ## Diagrama Visual
-<img width="1543" height="893" alt="image" src="https://github.com/user-attachments/assets/b55f8ab7-3758-49bb-bac5-6663f6f6cd97" />
+<img width="3068" height="1712" alt="XLZBRK~1" src="https://github.com/user-attachments/assets/0f020176-7b23-4628-ad15-aaafcfeeb7ab" />
