@@ -73,17 +73,6 @@ Simulam as telas e a interação do usuário (`AprovacaoController.java`).
 * `POST /aprovar/{id}`: Dispara o fluxo de aprovação.
 * `POST /rejeitar/{id}`: Dispara o fluxo de rejeição.
 
----
-
-## 💻 Exemplos de Código
-
-### Criação de Voluntário (No método `aprovar`)
-```java
-// Após mudar o status da solicitação
-Voluntario voluntario = new Voluntario();
-voluntario.setEntidade(entidade);
-// A instância é persistida aqui (Criação Implícita)
-voluntarioRepository.save(voluntario);
 
 ---
 
@@ -93,13 +82,4 @@ Vídeo demonstrando a relação entre os diagramas e o código, além da execuç
 
 [**👉 Assistir ao Vídeo de Explicação**](LINK_DO_VIDEO_AQUI)
 *(Substitua este link pelo URL do seu vídeo)*
-
 ---
-
-## 🚀 Instruções de Execução
-
-### Clonar e Rodar
-Execute o comando abaixo na raiz do projeto:
-
-```bash
-mvn spring-boot:run
