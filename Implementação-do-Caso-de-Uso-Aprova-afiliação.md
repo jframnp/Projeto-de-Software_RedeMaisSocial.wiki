@@ -80,6 +80,5 @@ Simulam as telas e a interação do usuário (`AprovacaoController.java`).
 
 Vídeo demonstrando a relação entre os diagramas e o código, além da execução do fluxo principal (listagem, detalhes, aprovação e rejeição).
 
-[**👉 Assistir ao Vídeo de Explicação**](LINK_DO_VIDEO_AQUI)
-*(Substitua este link pelo URL do seu vídeo)*
+[**👉 Assistir ao Vídeo de Explicação**](https://youtu.be/1fwBI1667Fs)
 ---
